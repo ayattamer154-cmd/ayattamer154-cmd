@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Ayat 👋
 
-<!--
-**ayattamer154-cmd/ayattamer154-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Studying Computer Science at Menoufia University, with an interest in Software Development and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Skills
+
+- Python | Java
+- Git & GitHub
+- Problem Solving
+
+Currently
+
+- Learning through Harvard's CS50P.
+- Building practical Python projects.
+- Improving programming fundamentals.
+
+Projects
+
+Check out my repositories to explore my work.
+
+Connect
+
+"LinkedIn" (https://www.linkedin.com/in/ayat-tamer-9b929b454/)
